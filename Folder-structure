@@ -1,0 +1,41 @@
+nelco-knowledge-system/
+│
+├── 01_SOPs/
+│   ├── 00_Master_SOPs/
+│   ├── Government/
+│   │   ├── Cybersecurity/
+│   │   ├── Policy/
+│   │   └── Compliance/
+│   ├── Software_Development/
+│   ├── AI_and_Data/
+│   └── Personal_Productivity/
+│
+├── 02_Templates/
+│   ├── SOP_Templates/
+│   ├── LaTeX/
+│   │   ├── White_Paper_Template/
+│   │   ├── Policy_Brief_Template.tex
+│   │   └── Technical_Report_Template.tex
+│   ├── Web/
+│   └── App/
+│
+├── 03_Projects/
+│   ├── AI_File_Processor_Agent/
+│   ├── Image_Text_Editor/
+│   ├── Government_Quantum_Cybersecurity_White_Paper/
+│   └── Archived/
+│
+├── 04_Concepts_and_Notes/
+│   ├── Software_Architecture/
+│   ├── AI/
+│   ├── DevOps/
+│   └── Government_and_Policy/
+│
+├── 05_Standards_and_Index/
+│   ├── Naming_Conventions.md
+│   ├── Folder_Structure_Rules.md
+│   ├── Technology_Stack_Standards.md
+│   └── Knowledge_Index.md
+│
+├── .gitignore
+└── README.md
